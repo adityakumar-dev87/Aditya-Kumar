@@ -1,5 +1,7 @@
-# 💫 About Me:
-🔭 I'm currently working on college projects and improving my coding skills.<br><br>🤝 I'm looking to collaborate on beginner-friendly projects and hackathons.<br><br>💡 I'm looking for help with problem-solving and becoming better at coding.<br><br>🌱 I'm currently learning JavaScript, Python and web development.<br><br>⚡ FUN FACT : I enjoy turning ideas into projects, even when I have to figure things out along the way.<br>
+ 💫 About Me<br>
+
+👨‍💻 I'm Aditya Kumar, a B.Tech Computer Science student passionate about software development and technology.
+<br>🌱 Currently learning JavaScript, Python, HTML and CSS while strengthening my programming fundamentals.<br>💻 I enjoy building projects, exploring new technologies and turning ideas into practical solutions.<br>🚀 **Interests:** Artificial Intelligence, Web Development, Software Engineering and Problem Solving.<br>🎯 **Hobbies:** Content Creation, Video Editing, Exploring New Technologies and Learning New Skills.<br>🤝 Open to collaborating on beginner-friendly projects, hackathons and learning opportunities.<br>⚡ My goal is to continuously improve my problem-solving skills and grow as a software developer.<br>"Still learning, still building, still becoming."
 
 
 # 💻 Tech Stack:
